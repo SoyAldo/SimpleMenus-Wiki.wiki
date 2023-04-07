@@ -91,20 +91,14 @@ argsUsageActions: "action-api"
 command: "command-api"
 
 # Diseño predefinido del menú.
-# Los objetos se definen en "items"
-# Cada nueva linea de la lista es una fila del menú.
-# Valores predefinidos:
-# - : Vacio
-layout:
-  - "panel*9"
-  - "panel,-*7,panel"
-  - "panel*9"
+# Seguir la guía de https://github.com/SoyAldo/SimpleMenus-Wiki/wiki/Layout
+layout: "layout-page"
 
 # Animaciones del menú.
-# Seguir la guía de https://github.com/SoyAldo/
+# Seguir la guía de https://github.com/SoyAldo/SimpleMenus-Wiki/wiki/Animations
 animations: "animations-page"
 
 # Objetos que se usaran en el menú.
-# Seguir la guía de https://github.com/SoyAldo/
+# Seguir la guía de https://github.com/SoyAldo/SimpleMenus-Wiki/wiki/Attributes-of-an-Item
 items: "items-page"
 ```
