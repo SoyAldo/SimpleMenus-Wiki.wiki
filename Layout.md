@@ -18,4 +18,5 @@ items:
   panel:
     material: "purple_stained_glass_pane"
 ```
+Resultado:
 ![Layout example](https://cdn.discordapp.com/attachments/1027441172509102170/1094056632884924416/image.png)
