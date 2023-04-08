@@ -3,6 +3,7 @@ El layout es una forma de establecer un diseño a un menú de una manera más f�
 
 ## ¿Cómo colocar el layout?
 Para colocar un layout simplemente se necesita agregar el atributo "layout" en un menú. Luego agregar una lista de texto en donde colocaremos nueve objetos divididos por una coma.
+
 Ejemplo:
 ```YML
 title: "Layout example"
