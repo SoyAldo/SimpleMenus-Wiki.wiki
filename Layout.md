@@ -20,4 +20,4 @@ items:
 ```
 Resultado:
 
-![Layout example](https://cdn.discordapp.com/attachments/1027441172509102170/1094056632884924416/image.png)
+![Layout example](https://cdn.discordapp.com/attachments/1027441172509102170/1094057422085169163/image.png)
